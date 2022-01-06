@@ -64,7 +64,7 @@ In this section, you are going to attach all the WisBlock modules and the antenn
 First, connect the RAK4631 WisBlock Core to the Base Board (if not connected yet). Then, place the accelerometer in slot D, which contains the interrupt pin configured in the firmware to wake up the mapper every time movement is detected. Then, connect the GNSS module in slot A, where there is a serial interface needed by the RAK1910. Make sure to always ensure the connection of the WisBlock modules by using compatible tiny screws. For a better understanding of the connection to be made, you can refer to the diagram below.
 
 <p align="center">
-  <img src="https://news.rakwireless.com/content/images/size/w1000/2021/10/exa-tracker-assy.png" alt="Connecting the WisBlock Modules - Image"/>
+  <img src="https://news.rakwireless.com/content/images/size/w1000/2022/01/Connecting-the-WisBlock-Modules.png" alt="Connecting the WisBlock Modules - Image"/>
 </p>
 
 ### **Connecting the antennas**
