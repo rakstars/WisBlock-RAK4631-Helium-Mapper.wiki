@@ -197,7 +197,7 @@ Set the LoRaWAN region
 AT+BAND=<REGION_CODE>
 ```
 
-If the sub-band configuration is needed for your region you can set it up with the following command.
+If you are using US915 or AU915 as the region, you must set the sub-band to 2 with the following command.
 
 ```
 AT+MASK=2
@@ -227,7 +227,7 @@ WisBlock Toolbox is a mobile application for Android. It includes an LPWAN SETUP
 
 Download [WisBlock ToolBox](https://play.google.com/store/apps/details?id=tk.giesecke.wisblock_toolbox) available for Android devices on Google Play.
 
-When you open the WisBlock ToolBox, you will find several modules. First, select *LPWAN SETUP*. Then, click on the Bluetooth icon to display the list of available devices and choose your Mapper from the list; it is shown with the prefix WB-Mapper. Next, enable the *Auto join* option, select the region, and set the value for the *Send Repeat Time* option. Then enter the LoRaWAN credentials and set the *Subband* value  (if needed).
+When you open the WisBlock ToolBox, you will find several modules. First, select *LPWAN SETUP*. Then, click on the Bluetooth icon to display the list of available devices and choose your Mapper from the list; it is shown with the prefix WB-Mapper. Next, enable the *Auto join* option, select the region, and set the value for the *Send Repeat Time* option. Then enter the LoRaWAN credentials and set the *Subband* value (you must set the sub-band to 2 when using US915 or AU915 as the region; otherwise, the default value is OK).
 
 ![](https://lh5.googleusercontent.com/u6TSnqBmc8SumBhzTHzhPJGsNU4sIZaiKUYzSaQzABIOucQIg3gOFjKocRcEGKa8Z8DAdc_Met7XGLArireBugwSKbtIk2ZBA5NMfIy-LqYRacKMbwpeieNu331XyL9xVvWlwMM8=s1600)
 
